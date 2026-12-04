@@ -8,5 +8,18 @@
     "description": "Poesis SAF plugins for Claude Code - preview channel (pre-releases).",
     "version": "0.0.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "poesis-saf-agentic-harness",
+      "description": "Deterministic governance - regulation - supervision - coordination of agentic organization: workflow orchestration; step, model, skill, instruction resolution; artifact transaction and versioning; logging; agent authorization.",
+      "license": "Apache-2.0",
+      "version": "1.0.0-alpha.4",
+      "source": {
+        "source": "github",
+        "repo": "poesis-cloud/saf-agentic-harness",
+        "ref": "claude-plugin-v1.0.0-alpha.4",
+        "sha": "926408defedefcd271c06565d464151359f8de28"
+      }
+    }
+  ]
 }
