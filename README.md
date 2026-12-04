@@ -68,6 +68,12 @@ The SAF `init` skill writes this file for a new workspace. A Claude Code entry a
 plugin repository has released a Claude Code plugin (orphan branch `claude-plugin`, tag
 `claude-plugin-v<version>`).
 
+Claude Code entries are published as git `url` sources over HTTPS, because `claude plugin update`
+clones a `github` source over SSH and fails on a machine whose SSH key does not work with GitHub
+(#13). An entry still published as `github` (harness 1.0.0-alpha.4, organization 1.0.0-alpha.5)
+updates with `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1 claude plugin update <plugin>@poesis-saf-preview`,
+the variable set in the shell (it has no effect in `.claude/settings.json`).
+
 Full documentation: <https://docs.poesis.cloud/saf/>.
 
 ## How this repository is updated
