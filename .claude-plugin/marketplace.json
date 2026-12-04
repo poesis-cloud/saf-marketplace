@@ -20,6 +20,33 @@
         "ref": "claude-plugin-v1.0.0-alpha.4",
         "sha": "926408defedefcd271c06565d464151359f8de28"
       }
+    },
+    {
+      "name": "poesis-saf-agentic-organization",
+      "version": "1.0.0-alpha.5",
+      "description": "A governed - regulated - supervised - coordinated agentic organization that applies SAFe\u00ae: portfolio, large solution, ART and team orchestrators, SAFe role authors and an expert bench that challenges every main artifact before the human gate.",
+      "source": {
+        "source": "github",
+        "repo": "poesis-cloud/saf-agentic-organization",
+        "ref": "claude-plugin-v1.0.0-alpha.5",
+        "sha": "f62ac329550e5f7307c6b8f1afc1cfc547079820"
+      },
+      "license": "Apache-2.0",
+      "keywords": [
+        "harness",
+        "organization",
+        "governance",
+        "regulation",
+        "supervision",
+        "coordination",
+        "orchestration",
+        "workflow",
+        "agent",
+        "skill",
+        "instruction",
+        "artifact",
+        "template"
+      ]
     }
   ]
 }
