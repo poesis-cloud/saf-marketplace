@@ -38,13 +38,13 @@
     },
     {
       "name": "poesis-saf-agentic-organization",
-      "version": "1.0.0-alpha.5",
+      "version": "1.0.0-alpha.6",
       "description": "A governed - regulated - supervised - coordinated agentic organization that applies SAFe\u00ae: portfolio, large solution, ART and team orchestrators, SAFe role authors and an expert bench that challenges every main artifact before the human gate.",
       "source": {
         "source": "github",
         "repo": "poesis-cloud/saf-agentic-organization",
-        "ref": "plugin-v1.0.0-alpha.5",
-        "sha": "075f16dba53a1d8286112236cd91538b51d7feb9"
+        "ref": "plugin-v1.0.0-alpha.6",
+        "sha": "36b49c0d5aa77fae734da693d75a676088bdd29b"
       },
       "license": "Apache-2.0",
       "keywords": [
