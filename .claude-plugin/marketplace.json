@@ -13,12 +13,12 @@
       "name": "poesis-saf-agentic-harness",
       "description": "Deterministic governance - regulation - supervision - coordination of agentic organization: workflow orchestration; step, model, skill, instruction resolution; artifact transaction and versioning; logging; agent authorization.",
       "license": "Apache-2.0",
-      "version": "1.0.0-alpha.4",
+      "version": "1.0.0-alpha.5",
       "source": {
-        "source": "github",
-        "repo": "poesis-cloud/saf-agentic-harness",
-        "ref": "claude-plugin-v1.0.0-alpha.4",
-        "sha": "926408defedefcd271c06565d464151359f8de28"
+        "source": "url",
+        "url": "https://github.com/poesis-cloud/saf-agentic-harness.git",
+        "ref": "claude-plugin-v1.0.0-alpha.5",
+        "sha": "febe715ca55c35ec0c4cfc0c481c54e3c9640439"
       }
     },
     {

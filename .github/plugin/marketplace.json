@@ -11,13 +11,13 @@
   "plugins": [
     {
       "name": "poesis-saf-agentic-harness",
-      "version": "1.0.0-alpha.4",
+      "version": "1.0.0-alpha.5",
       "description": "Deterministic governance - regulation - supervision - coordination of agentic organization: workflow orchestration; step, model, skill, instruction resolution; artifact transaction and versioning; logging; agent authorization.",
       "source": {
         "source": "github",
         "repo": "poesis-cloud/saf-agentic-harness",
-        "ref": "plugin-v1.0.0-alpha.4",
-        "sha": "d29f0452b435ae275a7d249e6474e6ea3691eef1"
+        "ref": "plugin-v1.0.0-alpha.5",
+        "sha": "0e08cca20ab4add402fa011c7a8b15143596b099"
       },
       "license": "Apache-2.0",
       "keywords": [
